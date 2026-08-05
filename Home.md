@@ -18,7 +18,7 @@ O SGI é uma aplicação web progressiva (PWA) voltada à gestão de manutençã
 ## Navegação
 | # | Tópico | Status |
 |---|---|---|
-| 1 | [Introdução](01-Introducao) | ✅ Disponível |
+| 1 | [Introdução](1.-Introdução) | ✅ Disponível |
 | 2 | [Estudo de Viabilidade](02-Estudo-de-Viabilidade) | ✅ Disponível |
 | 3 | [Técnicas de Levantamento de Requisitos](03-Tecnicas-de-Levantamento-de-Requisitos) | 🟡 Roteiros prontos — falta aplicar entrevista/questionário |
 | 4 | [Prototipagem](04-Prototipagem) | 🟡 Falta anexar protótipo do Figma |
