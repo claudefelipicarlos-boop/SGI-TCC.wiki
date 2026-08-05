@@ -23,8 +23,8 @@ O SGI é uma aplicação web progressiva (PWA) voltada à gestão de manutençã
 | 3 | [Técnicas de Levantamento de Requisitos](03-Tecnicas-de-Levantamento-de-Requisitos) | 🟡 Roteiros prontos — falta aplicar entrevista/questionário |
 | 4 | [Prototipagem](04-Prototipagem) | 🟡 Falta anexar protótipo do Figma |
 | 5 | [Estudo do Cliente](05-Estudo-do-Cliente) | ✅ Disponível |
-| 6 | Área de Atuação (Micro/Macrorregião) | 🕓 Em construção |
-| 7 | Concorrentes | 🕓 Em construção |
-| 8 | Legislação e Aspectos Contratuais | 🕓 Em construção |
+| 6 | [Área de Atuação](06-Area-de-Atuacao) | ✅ Disponível |
+| 7 | [Concorrentes](07-Concorrentes) | ✅ Disponível |
+| 8 | [Legislação e Aspectos Contratuais](08-Legislacao-e-Aspectos-Contratuais) | ✅ Disponível |
 
 Repositório do projeto: [github.com/claudefelipicarlos-boop/SGI-TCC](https://github.com/claudefelipicarlos-boop/SGI-TCC)
