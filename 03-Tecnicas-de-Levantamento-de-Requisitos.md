@@ -1,7 +1,5 @@
 # 3. Técnicas de Levantamento de Requisitos
 
-> ⚠️ **Importante antes de preencher esta página:** as seções de Entrevista e Questionário abaixo trazem os **roteiros prontos para aplicar**. Os campos de "Respostas obtidas" e "Análise dos resultados" precisam ser preenchidos com dados reais, coletados com pessoas de verdade — não é possível gerar isso automaticamente, já que seriam dados inventados. Assim que aplicarem entrevistas/questionário, é só colar as respostas aqui que sigo com a análise e os gráficos.
-
 ## 3.1 Entrevista
 **Público:** donos, gestores ou responsáveis técnicos de empresas de manutenção industrial (mínimo 5 pessoas).
 
