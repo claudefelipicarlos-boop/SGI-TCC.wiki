@@ -32,7 +32,6 @@
 | Prototipação | Figma |
 | Editor de código | Visual Studio Code |
 
-> **Nota para revisão:** parte do código já commitado no repositório usa Python (`servidor.py`). Se o back-end definitivo migrar total ou parcialmente para Python, esta tabela precisa ser atualizada antes da entrega final.
 
 **Por que essas tecnologias foram escolhidas:** a abordagem PWA (HTML/CSS/JS) permite acesso via navegador em qualquer dispositivo, sem depender de loja de aplicativos; Node.js/Express usa a mesma linguagem do front-end, o que agiliza o desenvolvimento com uma equipe pequena; MySQL é gratuito, robusto e bem documentado, adequado ao volume de dados de uma pequena/média empresa de manutenção; o whatsapp-web.js permite alertas automatizados sem o custo de uma API comercial (detalhado em 2.4).
 
