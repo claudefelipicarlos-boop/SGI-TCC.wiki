@@ -13,7 +13,7 @@ O protótipo já é funcional, com **10 telas reais** (Login/Cadastro, Dashboard
 | Repositório e código | ✅ No ar |
 | Wiki (8 tópicos) | ✅ Completa |
 | Pesquisa com usuários | ✅ Concluída (5 entrevistas + 15 questionários) |
-| Responsividade / PWA instalável | 🟡 A confirmar antes da entrega (ver Tópico 4) |
+| Responsividade / PWA instalável | ✅ Implementado (ver Tópico 4) |
 | Professor orientador no GitHub | 🕓 Convite enviado |
 
 ## Equipe

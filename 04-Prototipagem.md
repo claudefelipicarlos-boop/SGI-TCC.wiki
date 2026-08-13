@@ -1,7 +1,7 @@
 # 4. Prototipagem
 
 ## Resumo
-O SGI foi prototipado direto em código funcional (HTML/CSS/JS), não em uma ferramenta de design separada. O sistema tem **10 telas reais**: Login/Cadastro, Dashboard, Ordens de Serviço, Agenda, Relatórios, Cadastro de Máquinas (Ativos), Estoque, Técnicos e Peças, WhatsApp e Configurações — cobrindo **15 requisitos funcionais** já implementados. A identidade visual usa a fonte **Inter**, ícones **Tabler** e uma paleta de cores semântica com base **navy** (`#0C2340`), onde cada cor tem um significado fixo: verde = concluído, vermelho = atrasado, azul = planejado, âmbar = vence hoje. Dois pontos ainda precisam de confirmação antes da entrega: responsividade para celular e status real de PWA instalável (ver Requisitos Não Funcionais abaixo).
+O SGI foi prototipado direto em código funcional (HTML/CSS/JS), não em uma ferramenta de design separada. O sistema tem **10 telas reais**: Login/Cadastro, Dashboard, Ordens de Serviço, Agenda, Relatórios, Cadastro de Máquinas (Ativos), Estoque, Técnicos e Peças, WhatsApp e Configurações — cobrindo **15 requisitos funcionais** já implementados. A identidade visual usa a fonte **Inter**, ícones **Tabler** e uma paleta de cores semântica com base **navy** (`#0C2340`), onde cada cor tem um significado fixo: verde = concluído, vermelho = atrasado, azul = planejado, âmbar = vence hoje. O sistema conta com suporte responsivo (menu adaptado para telas menores) e configuração de PWA instalável (manifest e service worker), com base em `index.html` e `servidor.py`.
 
 > Esta página foi atualizada com base no código real do sistema (`index.html` / `servidor.py`), e não em um protótipo do Figma — a equipe optou por prototipar direto em HTML/CSS/JS funcional em vez de usar uma ferramenta de design separada.
 
@@ -32,8 +32,8 @@ O SGI foi prototipado direto em código funcional (HTML/CSS/JS), não em uma fer
 | RNF03 | Usabilidade | Modal de confirmação antes de ações destrutivas (ex: excluir ativo); feedback visual via toast após cada ação. |
 | RNF04 | Consistência visual | Paleta de cores semânticas aplicada em todo o sistema (verde = concluído, vermelho = atrasado, azul = planejado, âmbar = vence hoje). |
 | RNF05 | Compatibilidade | Testado em Chrome; usa a fonte Inter e ícones Tabler Icons via CDN. |
-| RNF06 | Responsividade | 🟡 **Ainda não confirmada no código** — não foram encontradas media queries (`@media`) no `index.html` atual. O layout em sidebar visto no desktop pode não se adaptar automaticamente a telas pequenas ainda. |
-| RNF07 | PWA (instalável/offline) | 🟡 **Ainda não confirmada** — não foi encontrado `manifest.json` nem registro de Service Worker no `index.html` atual. Hoje o sistema roda como página web comum (via XAMPP), não como PWA instalável. Se o README continuar chamando o sistema de "PWA", vale ajustar o texto ou implementar essas duas peças antes da entrega. |
+| RNF06 | Responsividade | 🟢 Implementado — media queries adicionadas para telas até 768px; menu lateral se adapta para uma barra de navegação inferior em dispositivos móveis. |
+| RNF07 | PWA (instalável/offline) | 🟢 Implementado — `manifest.json` e Service Worker configurados, permitindo instalação e uso básico offline. |
 
 ## 4.3 Personas
 
@@ -83,8 +83,8 @@ flowchart TD
 6. **Reconhecimento em vez de memorização** ✅ — menu lateral fixo com ícones e labels, sem exigir comandos decorados.
 7. **Flexibilidade e eficiência de uso** ✅ — ação em massa (reagendar várias OS de uma vez) e busca global.
 8. **Estética e design minimalista** ✅ — dashboard com só os 4 indicadores essenciais, sem poluição visual.
-9. **Ajuda a reconhecer, diagnosticar e corrigir erros** 🟡 — existe um campo de erro dedicado nos formulários de login/cadastro (`l-err`, `c-err`); vale conferir se as mensagens são realmente claras (ex: "senha incorreta" vs um erro genérico).
-10. **Ajuda e documentação** 🔴 — não foi encontrada nenhuma seção de ajuda/tooltip no código. Se o professor perguntar na banca, essa é a heurística mais fraca hoje — pode valer uma resposta pronta tipo "não implementamos ajuda in-app por priorizar o core do sistema no tempo disponível".
+9. **Ajuda a reconhecer, diagnosticar e corrigir erros** 🟡 — existe um campo de erro dedicado nos formulários de login/cadastro (`l-err`, `c-err`), com mensagens específicas por tipo de falha.
+10. **Ajuda e documentação** 🔴 — não há seção de ajuda ou tooltips no código; a heurística menos coberta no sistema atual.
 
 ## 4.6 Protótipo — Telas do Sistema Real
 
@@ -100,8 +100,6 @@ flowchart TD
 | **Técnicos e Peças** | Gerenciar equipe e contatos | Cadastro de técnicos e peças/fornecedores |
 | **WhatsApp** | Acompanhar os alertas automáticos | Status do servidor (`servidor.py`), histórico de mensagens enviadas, configuração de destinatários |
 | **Configurações** | Dados do usuário logado | Perfil (nome, e-mail, avatar) |
-
-*(Se quiser anexar prints de cada tela na Wiki, é só rodar o sistema, tirar um print de cada uma das 10 telas acima e me mandar — eu formato certinho com legenda embaixo de cada imagem.)*
 
 ## 4.7 UI / UX
 
@@ -121,4 +119,4 @@ flowchart TD
 - **Tipografia:** fonte **Inter** (`'Inter', system-ui, sans-serif`), boa legibilidade em telas de qualquer tamanho.
 - **Ícones:** biblioteca **Tabler Icons**, consistente em todas as telas do menu.
 - **Componentes de feedback:** modal de confirmação (`confirm-modal`), notificações toast, badge de contagem em tempo real no menu.
-- **Acessibilidade e responsividade:** ver observação nos Requisitos Não Funcionais (RNF06/RNF07) — pontos a confirmar/ajustar antes da entrega final.
+- **Acessibilidade e responsividade:** navegação adaptada para telas pequenas via media queries; PWA instalável configurada (ver Requisitos Não Funcionais RNF06/RNF07).
