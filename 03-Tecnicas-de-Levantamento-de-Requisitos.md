@@ -15,6 +15,7 @@
 9. Pagariam por um sistema especializado? Qual valor mensal?
 10. Quais dificuldades um sistema poderia resolver?
 
+<<<<<<< HEAD
 **Respostas obtidas:**
 
 | Pergunta | Entrevistado 1 | Entrevistado 2 | Entrevistado 3 | Entrevistado 4 | Entrevistado 5 |
@@ -32,12 +33,15 @@
 
 **Principais conclusões:** os cinco entrevistados têm de 5 a 14 anos de atuação e carteiras entre 22 e 80 clientes — ou seja, não são iniciantes, mas mesmo assim quatro dos cinco ainda controlam a operação em planilha, papel ou sistemas de terceiros; só um tem sistema próprio. Todos apontaram dificuldade em reativar clientes inativos e todos usam o WhatsApp como principal canal com o cliente, o que reforça a decisão de integrar alertas automáticos via WhatsApp no SGI. Os cinco confirmaram disposição a pagar por um sistema especializado, com valores convergindo para a faixa de R$80 a R$150/mês — dado que embasa diretamente os planos Básico (R$29) e Pro (R$59) definidos no Tópico 2, mostrando margem de precificação.
 
+=======
+>>>>>>> 16272257e3a0fefc14faadc16bbc2e20c0d65f6b
 ## 3.2 Questionário
 **Público:** profissionais de empresas de manutenção industrial ou áreas correlatas.
 **Participantes:** 15
 
 **Função dos participantes:**
 
+<<<<<<< HEAD
 ![Gráfico 1 — Função dos participantes](graficos/grafico-1-funcao-participantes.png)
 
 | Resposta | Qtd |
@@ -86,6 +90,11 @@
 **Dificuldades encontradas:** 10 dos 15 participantes já perderam informações importantes por falta de um sistema, e a combinação de agendamento manual (11) com controle via planilha/papel (9 no total) explica esse padrão — sem automação, a perda de histórico é praticamente uma questão de tempo, não de exceção.
 
 **Síntese:** o levantamento (entrevistas + questionário) confirma o problema descrito no Tópico 1: empresas de manutenção de portes variados, mesmo com anos de experiência, ainda dependem de controles manuais, sofrem com histórico perdido e comunicação informal via WhatsApp. Há também sinal claro de disposição a pagar (14 de 15 participantes do questionário disseram "sim" ou "talvez"), com faixa de preço aceitável (R$50–150/mês) compatível com os planos já definidos para o SGI.
+=======
+**Resultados obtidos:** *(preencher após aplicação)*
+
+## 3.3 Análise dos Resultados
+>>>>>>> 16272257e3a0fefc14faadc16bbc2e20c0d65f6b
 
 ## 3.4 Leis, Normas e Boas Práticas Relacionadas
 - **LGPD (Lei 13.709/2018):** o sistema armazena dados de clientes (nome, contato, histórico) e por isso precisa seguir princípios de proteção de dados pessoais — coleta com finalidade definida, segurança no armazenamento e possibilidade de exclusão de dados a pedido do titular.
