@@ -32,7 +32,7 @@ O SGI foi prototipado direto em código funcional (HTML/CSS/JS), não em uma fer
 | RNF03 | Usabilidade | Modal de confirmação antes de ações destrutivas (ex: excluir ativo); feedback visual via toast após cada ação. |
 | RNF04 | Consistência visual | Paleta de cores semânticas aplicada em todo o sistema (verde = concluído, vermelho = atrasado, azul = planejado, âmbar = vence hoje). |
 | RNF05 | Compatibilidade | Testado em Chrome; usa a fonte Inter e ícones Tabler Icons via CDN. |
-| RNF06 | Responsividade | 🟡 **Ainda não confirmada no código** — não foram encontradas media queries (`@media`) no `index.html` atual. O layout em sidebar visto no desktop pode não se adaptar automaticamente a telas pequenas ainda. Vale testar em celular antes da apresentação. |
+| RNF06 | Responsividade | 🟡 **Ainda não confirmada no código** — não foram encontradas media queries (`@media`) no `index.html` atual. O layout em sidebar visto no desktop pode não se adaptar automaticamente a telas pequenas ainda. |
 | RNF07 | PWA (instalável/offline) | 🟡 **Ainda não confirmada** — não foi encontrado `manifest.json` nem registro de Service Worker no `index.html` atual. Hoje o sistema roda como página web comum (via XAMPP), não como PWA instalável. Se o README continuar chamando o sistema de "PWA", vale ajustar o texto ou implementar essas duas peças antes da entrega. |
 
 ## 4.3 Personas
