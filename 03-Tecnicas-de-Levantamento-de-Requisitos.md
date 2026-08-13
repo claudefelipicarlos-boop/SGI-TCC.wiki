@@ -15,10 +15,6 @@
 9. Vocês estariam dispostos a pagar por um sistema especializado? Que valor mensal considerariam razoável?
 10. Quais dificuldades vocês enfrentam hoje que um sistema poderia resolver?
 
-**Perguntas realizadas:** *(usar a lista acima, ou marcar quais foram efetivamente aplicadas)*
-**Respostas obtidas:** *(preencher após aplicação — uma seção por entrevistado)*
-**Principais conclusões:** *(preencher após analisar as respostas)*
-
 ## 3.2 Questionário
 **Público:** profissionais de empresas de manutenção industrial ou áreas correlatas (mínimo 15 pessoas).
 
