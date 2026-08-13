@@ -35,7 +35,6 @@
 **Resultados obtidos:** *(preencher após aplicação)*
 
 ## 3.3 Análise dos Resultados
-*(Preencher após aplicar entrevista e questionário. Deve incluir gráficos com: respostas mais frequentes, principais necessidades dos usuários, dificuldades encontradas.)*
 
 ## 3.4 Leis, Normas e Boas Práticas Relacionadas
 Levantamento preliminar do que pode influenciar o desenvolvimento do sistema:
