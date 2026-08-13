@@ -32,7 +32,6 @@
 11. Se sim, qual valor mensal considerariam justo? *(até R$50 / R$50–100 / R$100–200 / acima de R$200)*
 12. Comentários ou sugestões adicionais *(discursiva, opcional)*
 
-**Quantidade de participantes:** *(preencher após aplicação — mínimo 15)*
 **Resultados obtidos:** *(preencher após aplicação)*
 
 ## 3.3 Análise dos Resultados
