@@ -1,7 +1,5 @@
 # 6. Área de Atuação
 
-> ⚠️ Ver nota sobre público-alvo no rodapé desta página — os números abaixo foram calculados considerando qualquer negócio com máquinas que precisam de manutenção (não só empresas que prestam manutenção como serviço). Alinhar com os Tópicos 1 e 5 antes da entrega final.
-
 ## 6.1 Microrregião
 
 A microrregião escolhida para implantação inicial é a **Pequena Região de Mogi Guaçu** (classificação IBGE), composta por 7 municípios: Mogi Guaçu, Mogi Mirim, Itapira, Aguaí, Estiva Gerbi, Engenheiro Coelho e Santo Antônio de Posse.
@@ -29,5 +27,5 @@ A macrorregião definida para expansão é a **Região Administrativa (RA) de Ca
 ### Fontes consultadas
 EmpresAqui, Econodata, IBGE (Censo 2022), Fundação Seade / Agência SP, Prefeitura de Mogi Guaçu, Câmara Municipal de Mogi Mirim, SEBRAE-SP, Região Campinas Org, Caravela.info.
 
-### ⚠️ Nota sobre público-alvo
+###  Nota sobre público-alvo
 Esta página usa os números do documento *Micro_Macro_Regiao_TCC*, que considera como mercado qualquer negócio com máquinas precisando de manutenção (indústrias, padarias, sorveterias etc). Já os Tópicos 1 e 5 desta Wiki descrevem o público-alvo como empresas que **prestam** serviço de manutenção. Vale alinhar qual é a definição oficial antes da entrega final, pra manter a Wiki e o TCC consistentes.
