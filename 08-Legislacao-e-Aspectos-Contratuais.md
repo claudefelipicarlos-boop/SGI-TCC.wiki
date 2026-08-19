@@ -26,8 +26,6 @@
 
 O documento de Termos de Uso já cobre 16 seções: Definições, Aceitação dos Termos, Descrição do Sistema, Registro e Conta, Licença de Uso e Restrições, Privacidade/LGPD, Propriedade Intelectual, Garantias e Limitação de Responsabilidade, Indenização, Pagamento e Renovação, Interrupção/Encerramento, Cancelamento/Reembolso, Modificação dos Termos, Legislação e Resolução de Disputas, Contatos e Disposições Gerais.
 
-> **Atenção antes de usar em produção:** os e-mails de contato usados no documento (ex: `privacidade@sgimanutencao.com.br`) são fictícios e precisam ser trocados por endereços reais antes de qualquer publicação oficial.
-
 ---
 ### Fontes consultadas
 Planalto (LGPD, Marco Civil, CDC, leis fiscais), ABNT, normas regulamentadoras do Ministério do Trabalho — documentos de domínio público já usados na elaboração dos Termos de Uso do projeto.
