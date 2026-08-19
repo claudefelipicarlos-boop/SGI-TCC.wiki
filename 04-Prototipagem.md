@@ -3,8 +3,6 @@
 ## Resumo
 O SGI foi prototipado direto em código funcional (HTML/CSS/JS), não em uma ferramenta de design separada. O sistema tem **10 telas reais**: Login/Cadastro, Dashboard, Ordens de Serviço, Agenda, Relatórios, Cadastro de Máquinas (Ativos), Estoque, Técnicos e Peças, WhatsApp e Configurações — cobrindo **15 requisitos funcionais** já implementados. A identidade visual usa a fonte **Inter**, ícones **Tabler** e uma paleta de cores semântica com base **navy** (`#0C2340`), onde cada cor tem um significado fixo: verde = concluído, vermelho = atrasado, azul = planejado, âmbar = vence hoje. O sistema conta com suporte responsivo (menu adaptado para telas menores) e configuração de PWA instalável (manifest e service worker), com base em `index.html` e `servidor.py`.
 
-> Esta página foi atualizada com base no código real do sistema (`index.html` / `servidor.py`), e não em um protótipo do Figma — a equipe optou por prototipar direto em HTML/CSS/JS funcional em vez de usar uma ferramenta de design separada.
-
 ## 4.1 Requisitos Funcionais
 | Código | Requisito | Descrição |
 |---|---|---|
