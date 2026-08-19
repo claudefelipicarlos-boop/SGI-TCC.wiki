@@ -3,7 +3,18 @@
 Bem-vindo à documentação oficial do TCC **SGI**, desenvolvido como Trabalho de Conclusão de Curso do Técnico em Desenvolvimento de Sistemas (ETEC Euro Albino de Souza).
 
 ## Sobre o projeto
-O SGI é uma aplicação web progressiva (PWA) voltada à gestão de manutenção industrial, criada para ajudar empresas prestadoras de serviços de manutenção a organizar ordens de serviço, agendar manutenções preventivas e corretivas, acompanhar o histórico de clientes e se comunicar de forma automatizada via WhatsApp.
+O SGI é uma aplicação web voltada à gestão de manutenção industrial, criada para ajudar empresas prestadoras de serviços de manutenção a organizar ordens de serviço, agendar manutenções preventivas e corretivas, acompanhar o histórico de clientes e se comunicar de forma automatizada via WhatsApp.
+
+O protótipo já é funcional, com **10 telas reais** (Login/Cadastro, Dashboard, Ordens de Serviço, Agenda, Relatórios, Cadastro de Máquinas, Estoque, Técnicos e Peças, WhatsApp e Configurações), construídas direto em HTML/CSS/JS. O escopo foi validado com pesquisa real: **5 entrevistas** e um **questionário com 15 respondentes** (detalhes no Tópico 3).
+
+## Status do Projeto
+| Item | Situação |
+|---|---|
+| Repositório e código | ✅ No ar |
+| Wiki (8 tópicos) | ✅ Completa |
+| Pesquisa com usuários | ✅ Concluída (5 entrevistas + 15 questionários) |
+| Responsividade / PWA instalável | ✅ Implementado (ver Tópico 4) |
+| Professor orientador no GitHub | 🕓 Convite enviado |
 
 ## Equipe
 | Integrante | Função |
@@ -20,8 +31,8 @@ O SGI é uma aplicação web progressiva (PWA) voltada à gestão de manutençã
 |---|---|---|
 | 1 | [Introdução](1.-Introdução) | ✅ Disponível |
 | 2 | [Estudo de Viabilidade](02-Estudo-de-Viabilidade) | ✅ Disponível |
-| 3 | [Técnicas de Levantamento de Requisitos](03-Tecnicas-de-Levantamento-de-Requisitos) | 🟡 Roteiros prontos — falta aplicar entrevista/questionário |
-| 4 | [Prototipagem](04-Prototipagem) | 🟡 Falta anexar protótipo do Figma |
+| 3 | [Técnicas de Levantamento de Requisitos](03-Tecnicas-de-Levantamento-de-Requisitos) | ✅ Disponível |
+| 4 | [Prototipagem](04-Prototipagem) | ✅ Disponível |
 | 5 | [Estudo do Cliente](05-Estudo-do-Cliente) | ✅ Disponível |
 | 6 | [Área de Atuação](06-Area-de-Atuacao) | ✅ Disponível |
 | 7 | [Concorrentes](07-Concorrentes) | ✅ Disponível |
