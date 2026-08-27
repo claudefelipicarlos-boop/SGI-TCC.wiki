@@ -1,11 +1,17 @@
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dedce035-7fff-0efe-3124-54fe2b3e550b"><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:4pt;"><span style="font-size:20pt;font-family:'Times New Roman',serif;color:#0c2340;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Casos de Teste — SGI</span></p><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:3pt;"><span style="font-size:10.5pt;font-family:'Times New Roman',serif;color:#6b7382;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sistema de Gestão Industrial — 1 caso de teste de cada tipo (Funcional, Interface, Integração, API, Segurança, Performance)</span></p><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:15pt;"><span style="font-size:9pt;font-family:'Times New Roman',serif;color:#6b7382;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Estrutura de campos e prefixos de código conforme o &quot;Modelo de Formulário de Teste de Software&quot; fornecido pelo aluno.</span></p><h1 dir="ltr" style="line-height:1.2;margin-top:5pt;margin-bottom:8pt;"><span style="font-size:16pt;font-family:'Times New Roman',serif;color:#0c2340;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sobre esta versão</span></h1><div dir="ltr" style="margin-left:0pt;" align="left">
-Objetivo deste documento | Apresentação de hoje: 1 caso de teste representativo de cada tipo do modelo (CT, UI, INT, API, SEC, PERF), independente do resultado ter sido Aprovado ou Reprovado.
+<!--StartFragment--><html><head></head><body><h1>Casos de Teste — SGI</h1>
+<p>Sistema de Gestão Industrial — 1 caso de teste de cada tipo (Funcional, Interface, Integração, API, Segurança, Performance)</p>
+<p><em>Estrutura de campos e prefixos de código conforme o "Modelo de Formulário de Teste de Software" fornecido pelo aluno.</em></p>
+<h2>Sobre esta versão</h2>
+
+Campo | Descrição
 -- | --
+Objetivo deste documento | Apresentação de hoje: 1 caso de teste representativo de cada tipo do modelo (CT, UI, INT, API, SEC, PERF), independente do resultado ter sido Aprovado ou Reprovado.
 Método de execução | Casos CT/UI/INT/SEC: testes automatizados em Node.js (testes/test_tipos.js), executando o CÓDIGO REAL extraído de index.html. Caso API: teste automatizado em Python (testes/test_api.py), subindo o servidor HTTP REAL de servidor.py numa porta local e fazendo requisições HTTP de verdade (só a função que abre o Chrome via Selenium foi substituída por um dublê).
 Suíte completa | Este documento mostra 1 caso de cada tipo. A suíte completa, com 23 casos (12 CT, 3 UI, 2 INT, 2 API, 3 SEC, 1 PERF — 18 aprovados, 5 reprovados), está documentada em Casos_de_Teste_SGI_Tipos.docx.
 
-</div><br /></b><!--EndFragment-->
+
+<p><strong>3 aprovados, 3 reprovados</strong> — os reprovados são achados reais (bug de concorrência, XSS, custo de performance), ainda sem correção aplicada.</p></body></html><!--EndFragment-->
 </body>
 </html>
