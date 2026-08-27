@@ -80,3 +80,4 @@ SEC-001 — regra do Firestore comparando resource.data.clienteId com o clienteI
 SEC-002 — função escapeHtml() aplicada a todo valor de usuário antes de entrar em innerHTML.
 SEC-003 — exigir uma chave de API no header, e restringir Access-Control-Allow-Origin ao domínio real do app.
 
+![diagrama](diagramas_achados.png)
