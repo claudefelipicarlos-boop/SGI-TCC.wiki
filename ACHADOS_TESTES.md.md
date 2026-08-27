@@ -1,83 +1,11 @@
-Achados de Teste — SGI (26/08/2026)
-Suíte de testes automatizados (CT, UI, INT, API, SEC, PERF) rodada contra o código real do sistema. 5 achados reais ainda sem correção, documentados abaixo com o trecho de código que prova o problema.
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dedce035-7fff-0efe-3124-54fe2b3e550b"><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:4pt;"><span style="font-size:20pt;font-family:'Times New Roman',serif;color:#0c2340;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Casos de Teste — SGI</span></p><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:3pt;"><span style="font-size:10.5pt;font-family:'Times New Roman',serif;color:#6b7382;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sistema de Gestão Industrial — 1 caso de teste de cada tipo (Funcional, Interface, Integração, API, Segurança, Performance)</span></p><p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:15pt;"><span style="font-size:9pt;font-family:'Times New Roman',serif;color:#6b7382;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Estrutura de campos e prefixos de código conforme o &quot;Modelo de Formulário de Teste de Software&quot; fornecido pelo aluno.</span></p><h1 dir="ltr" style="line-height:1.2;margin-top:5pt;margin-bottom:8pt;"><span style="font-size:16pt;font-family:'Times New Roman',serif;color:#0c2340;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sobre esta versão</span></h1><div dir="ltr" style="margin-left:0pt;" align="left">
+Objetivo deste documento | Apresentação de hoje: 1 caso de teste representativo de cada tipo do modelo (CT, UI, INT, API, SEC, PERF), independente do resultado ter sido Aprovado ou Reprovado.
+-- | --
+Método de execução | Casos CT/UI/INT/SEC: testes automatizados em Node.js (testes/test_tipos.js), executando o CÓDIGO REAL extraído de index.html. Caso API: teste automatizado em Python (testes/test_api.py), subindo o servidor HTTP REAL de servidor.py numa porta local e fazendo requisições HTTP de verdade (só a função que abre o Chrome via Selenium foi substituída por um dublê).
+Suíte completa | Este documento mostra 1 caso de cada tipo. A suíte completa, com 23 casos (12 CT, 3 UI, 2 INT, 2 API, 3 SEC, 1 PERF — 18 aprovados, 5 reprovados), está documentada em Casos_de_Teste_SGI_Tipos.docx.
 
-Nota: não tenho acesso ao navegador rodando o app nesta sessão, então as "evidências" aqui são o código-fonte real (mais forte que print de tela — mostra a causa, não só o sintoma). Se quiser, tire um print da tela reproduzindo cada cenário e adicione nas seções abaixo.
-
-
-🔴 INT-001 — Numeração de OS não é atômica (condição de corrida)
-Duas OS criadas ao mesmo tempo podem receber o mesmo número (OS-XXXX).
-
-const snap=await db.collection('ordens_servico').get();
-
-const num=`OS-${2900+snap.size+1}`;
-
-Lê o tamanho da coleção e grava em duas chamadas separadas — sem transação. Comparar com o padrão correto, já usado em Máquina/Técnico/Peça:
-
-async function proximoCodigo(tipoContador,prefixo){
-
-  const ref=db.collection('contadores').doc(tipoContador);
-
-  const novoSeq=await db.runTransaction(async tx=>{
-
-    const snap=await tx.get(ref);
-
-    const atual=(snap.exists&&snap.data().seq)||0;
-
-    const novo=atual+1;
-
-    tx.set(ref,{seq:novo},{merge:true});
-
-    return novo;
-
-  });
-
-  return `${prefixo}-${String(novoSeq).padStart(4,'0')}`;
-
-}
-
-
-🔴 PERF-001 — Mesma causa raiz: custo de leitura cresce sem limite
-Cada OS nova lê a coleção inteira só pra contar quantos documentos já existem (3.000 OS cadastradas = 3.000 documentos lidos pra gerar 1 número). proximoCodigo() lê sempre exatamente 1 documento, não importa o tamanho da coleção.
-
-
-🔴 SEC-001 — Regra do Firestore não isola dados por cliente
-allow read, write: if request.auth != null;
-
-Só exige estar logado — não compara o clienteId do documento com o da conta. Qualquer conta autenticada consegue ler/gravar dados de outro cliente usando o SDK do Firestore direto, contornando as telas do app.
-
-
-🔴 SEC-002 — XSS armazenado (nome de cliente vira código malicioso)
-function popularClientesConta(){
-
-  const sel=document.getElementById('ct-cliente');if(!sel)return;
-
-  const v=sel.value;
-
-  sel.innerHTML='<option value="">Selecione...</option>'+[...CL].sort((a,b)=>(a.nome||'').localeCompare(b.nome||'')).map(c=>`<option value="${c.id}">${c.nome}</option>`).join('');
-
-  sel.value=v;
-
-}
-
-${c.nome} entra direto no innerHTML, sem escapar. Um cliente cadastrado com nome <img src=x onerror="..."> executa o script no navegador de quem abrir essa tela. Mesmo padrão aparece em ~48 pontos do index.html.
-
-
-🔴 SEC-003 — Endpoint de WhatsApp sem autenticação
-def _cors(self):
-
-    self.send_header("Access-Control-Allow-Origin",  "*")
-
-    self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-
-    self.send_header("Access-Control-Allow-Headers", "Content-Type")
-
-O endpoint /enviar (dispara mensagem real de WhatsApp) aceita qualquer requisição, de qualquer origem (Access-Control-Allow-Origin: *), sem senha nem token.
-
-
-Correções recomendadas (resumo)
-INT-001 / PERF-001 — trocar a numeração de OS por um contador transacional (proximoCodigo), igual ao já usado em MAQ/TEC/PC.
-SEC-001 — regra do Firestore comparando resource.data.clienteId com o clienteId da conta logada.
-SEC-002 — função escapeHtml() aplicada a todo valor de usuário antes de entrar em innerHTML.
-SEC-003 — exigir uma chave de API no header, e restringir Access-Control-Allow-Origin ao domínio real do app.
-
-![diagrama](diagramas_achados.png)
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
